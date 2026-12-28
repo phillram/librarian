@@ -1,0 +1,11 @@
+.scratch/
+__pycache__/
+
+# Your own settings and your library's data
+config_local.py
+state.json
+exceptions.tsv
+journal.jsonl
+audit.html
+runs/
+snapshots/
